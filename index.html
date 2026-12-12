@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1984 | A Literary Analysis</title>
+<style>
+:root{--bg:#101114;--panel:#191b20;--panel2:#22252c;--text:#f1f1f1;--muted:#b8bbc3;--red:#a51f2b;--red2:#d43b48;--line:#343740;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.68}
+header{position:sticky;top:0;z-index:10;background:rgba(13,14,17,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navwrap{max-width:var(--max);margin:auto;padding:0 22px;display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:18px}
+.brand{font-weight:800;letter-spacing:2px;color:white;text-decoration:none;font-size:1.15rem}.brand span{color:var(--red2)}
+nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+nav button{background:transparent;border:0;color:var(--muted);font-size:.88rem;padding:9px 10px;border-radius:5px;cursor:pointer}
+nav button:hover,nav button.active{background:var(--panel2);color:white}
+main{max-width:var(--max);margin:auto;padding:36px 22px 80px}
+.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero{min-height:480px;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(8,9,12,.97),rgba(8,9,12,.76),rgba(8,9,12,.25)),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 5px,rgba(255,255,255,.018) 6px 7px);pointer-events:none}
+.herotext{position:relative;z-index:1;padding:clamp(28px,7vw,78px);max-width:760px}
+.eyebrow{color:var(--red2);font-size:.78rem;letter-spacing:3px;font-weight:bold;text-transform:uppercase}
+h1{font-size:clamp(3.5rem,10vw,7rem);line-height:.92;letter-spacing:-4px;margin:18px 0}
+h2{font-size:2rem;line-height:1.15;margin:0 0 16px}h3{margin:0 0 8px;color:#fff}
+.lead{font-size:1.15rem;color:#e0e0e0;max-width:650px}
+.meta{color:var(--muted);font-size:.92rem;margin-top:25px}
+.rule{height:3px;width:65px;background:var(--red2);margin:18px 0 26px}
+.sectionhead{margin:0 0 26px}.sectionhead p{color:var(--muted);margin:0;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card p:last-child{margin-bottom:0}.card p{color:#d7d8dc}
+.full{grid-column:1/-1}
+.kicker{color:var(--red2);font-size:.75rem;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+.quote{font-family:Georgia,serif;font-size:1.35rem;line-height:1.45;border-left:3px solid var(--red2);padding:8px 0 8px 18px;margin:16px 0;color:#fff}
+.small{font-size:.88rem;color:var(--muted)}
+.pill{display:inline-block;border:1px solid #633039;color:#f0b7bd;padding:4px 9px;border-radius:99px;font-size:.76rem;margin:4px 5px 0 0}
+.character{display:grid;grid-template-columns:130px 1fr;gap:18px;align-items:start}
+.characterart{min-height:145px;border-radius:8px;background:linear-gradient(145deg,#3b171d,#15171b);display:flex;align-items:center;justify-content:center;font-size:3rem;color:#f2c3c7}
+footer{border-top:1px solid var(--line);padding:25px 22px;color:var(--muted);text-align:center;font-size:.85rem}
+.callout{background:#24171a;border:1px solid #633039;border-radius:9px;padding:16px 18px;color:#eadde0}
+a{color:#f08b94}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red2);outline-offset:3px}
+@media(max-width:760px){.navwrap{align-items:flex-start;flex-direction:column;padding:14px 18px}nav{justify-content:flex-start}nav button{padding:8px}.grid{grid-template-columns:1fr}.character{grid-template-columns:90px 1fr}.characterart{min-height:110px}.hero{min-height:430px}h1{letter-spacing:-2px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="navwrap">
+  <a class="brand" href="#" onclick="showPage('home');return false">1984<span>.</span></a>
+  <nav aria-label="Main navigation">
+   <button class="active" data-page="home">Home</button>
+   <button data-page="plot">Plot</button>
+   <button data-page="review">Review</button>
+   <button data-page="commentary">Commentary</button>
+   <button data-page="themes">Themes</button>
+   <button data-page="author">Author</button>
+   <button data-page="characters">Characters</button>
+   <button data-page="evidence">Quotes & Reflection</button>
+  </nav>
+ </div>
+</header>
+<main>
+<section id="home" class="page active">
+ <div class="hero"><div class="herotext">
+  <div class="eyebrow">A literary analysis · George Orwell</div>
+  <h1>1984</h1>
+  <div class="rule"></div>
+  <p class="lead">What happens when a government controls not only what people do, but what they are allowed to think?</p>
+  <p class="meta">A dystopian novel about surveillance, truth, language, and freedom.<br>First published in 1949 · Dystopian fiction</p>
+ </div></div>
+ <div class="grid" style="margin-top:22px">
+  <article class="card"><div class="kicker">The novel</div><h2 style="margin-top:8px">A world without privacy</h2><p>In Oceania, the Party watches its citizens, rewrites the past, and demands complete loyalty to Big Brother. Winston Smith begins to question the official version of reality—and discovers how dangerous independent thought can be.</p></article>
+  <article class="card"><div class="kicker">Central question</div><h2 style="margin-top:8px">Who controls the truth?</h2><p>Orwell explores how power can be maintained through propaganda, fear, surveillance, and the manipulation of language. The novel asks readers to consider why truth and independent thought matter.</p></article>
+ </div>
+ <p class="small" style="margin-top:22px">Use the navigation above to explore the plot, review, literary analysis, themes, author’s purpose, characters, and textual evidence.</p>
+</section>
+
+<section id="plot" class="page">
+ <div class="sectionhead"><div class="eyebrow">01 / Story</div><h2>Plot Summary</h2><div class="rule"></div><p>A summary of Winston Smith’s attempt to preserve his individuality in a society built around total control.</p></div>
+ <div class="card">
+  <p>Winston Smith lives in Oceania, a totalitarian superstate ruled by the Party and its symbolic leader, Big Brother. The government monitors citizens through telescreens, controls the news, and treats independent thought as a serious crime. Winston works at the Ministry of Truth, where he alters old documents so that the historical record always supports the Party.</p>
+  <p>Although he appears obedient, Winston privately doubts the Party and begins keeping a secret diary. He starts a forbidden relationship with Julia, who also resists the Party in her own way. Their relationship gives them a brief sense of privacy and freedom. Winston also believes that O’Brien, an influential Party member, may secretly oppose the government.</p>
+  <p>Winston and Julia are eventually arrested. O’Brien reveals that he has been loyal to the Party and participates in Winston’s imprisonment and psychological conditioning at the Ministry of Love. The Party does not merely want Winston to obey; it wants him to accept its version of reality.</p>
+  <p>By the end, Winston’s resistance has been destroyed. He has been separated from Julia and has surrendered his independent judgment. The bleak ending shows the Party achieving its goal: control over Winston’s thoughts and loyalty.</p>
+ </div>
+ <div class="callout" style="margin-top:18px"><strong>Why the ending matters:</strong> Winston’s defeat makes the novel a warning rather than a conventional story of rebellion and victory. It shows the terrifying reach of a system that tries to control both public behavior and private belief.</div>
+</section>
+
+<section id="review" class="page">
+ <div class="sectionhead"><div class="eyebrow">02 / Evaluation</div><h2>Book Review</h2><div class="rule"></div><p>An evaluation of the novel’s strengths, limitations, and lasting impact.</p></div>
+ <div class="grid">
+  <article class="card"><div class="kicker">Overall rating</div><h2 style="font-size:3rem;margin:8px 0">9<span style="color:var(--red2)">/10</span></h2><p class="small">Personal evaluation</p><p><span class="pill">Dystopian</span><span class="pill">Political fiction</span><span class="pill">Psychological</span></p></article>
+  <article class="card"><h3>Who might enjoy it?</h3><p>I would recommend <em>1984</em> to readers interested in politics, history, psychology, and dystopian stories. It is especially worthwhile for people who enjoy books that raise difficult questions instead of giving easy answers.</p></article>
+  <article class="card full"><h3>Review</h3><p><em>1984</em> is a disturbing but fascinating novel about what can happen when a government gains nearly unlimited power. Orwell builds a society in which surveillance, propaganda, and fear shape everyday life. The world feels frightening because the Party tries to control not only citizens’ actions but also their memories and beliefs.</p><p>Winston is an interesting main character because he is not a fearless hero. He is uncertain and often afraid, but he still wants to know the truth. His relationship with Julia briefly offers hope and shows the importance of human connection. The ending is especially powerful because it refuses to provide a simple happy resolution.</p><p>Some sections move slowly, especially when the novel explains the Party’s political system. However, those explanations help readers understand how the society operates. Overall, the book is memorable because its questions about truth, privacy, and power remain important.</p></article>
+ </div>
+</section>
+
+<section id="commentary" class="page">
+ <div class="sectionhead"><div class="eyebrow">03 / Craft</div><h2>Literary Commentary</h2><div class="rule"></div><p>Orwell uses irony, symbolism, setting, and characterization to make the Party’s control feel complete.</p></div>
+ <div class="grid">
+  <article class="card"><h3>Irony</h3><p>The Party gives its institutions names such as the Ministry of Truth, Ministry of Love, and Ministry of Peace. Their actual purposes contradict those names: the Ministry of Truth alters facts, the Ministry of Love enforces obedience, and the Ministry of Peace is connected to war. This irony exposes the gap between the Party’s language and its actions.</p></article>
+  <article class="card"><h3>Symbolism</h3><p>Big Brother’s image symbolizes the Party’s authority and constant surveillance. His face appears throughout public life, making citizens feel watched even when no official is visibly present. He becomes the personal symbol of a system that demands loyalty.</p></article>
+  <article class="card"><h3>Setting</h3><p>Oceania’s decaying buildings, shortages, propaganda, and telescreens create an atmosphere of fear and exhaustion. The setting shows that the Party values control more than citizens’ comfort or well-being. It also makes privacy seem almost impossible.</p></article>
+  <article class="card"><h3>Characterization</h3><p>Winston’s changing behavior reveals the effects of oppression. At first, he tries to protect his memories and private beliefs. As the Party pressures him, his confidence weakens. His transformation helps readers understand the psychological cost of totalitarian control.</p></article>
+  <article class="card full"><h3>Point of view and tone</h3><p>The story is told mainly through Winston’s perspective, so readers experience the uncertainty and fear of Oceania alongside him. The bleak, tense tone reinforces the idea that resistance is dangerous and that the Party’s influence reaches into ordinary life.</p></article>
+ </div>
+</section>
+
+<section id="themes" class="page">
+ <div class="sectionhead"><div class="eyebrow">04 / Meaning</div><h2>Major Themes</h2><div class="rule"></div><p>The novel connects political power to the control of information, language, relationships, and personal identity.</p></div>
+ <div class="grid">
+  <article class="card"><div class="kicker">Theme 01</div><h3>Surveillance and control</h3><p>The Party monitors citizens through telescreens, informants, and the Thought Police. Because people cannot be sure when they are being watched, they learn to monitor their own behavior. Orwell shows how surveillance can destroy privacy and discourage people from expressing independent ideas.</p></article>
+  <article class="card"><div class="kicker">Theme 02</div><h3>Truth and history</h3><p>Winston’s work involves changing historical records to match the Party’s current claims. This suggests that whoever controls records can influence what society accepts as true. Orwell warns that people become vulnerable when reliable evidence and shared facts disappear.</p></article>
+  <article class="card"><div class="kicker">Theme 03</div><h3>Language and thought</h3><p>Newspeak is designed to shrink the language available to citizens. The Party hopes that removing words will also limit the ideas people can form and communicate. Orwell explores how language shapes thought and why freedom of expression matters.</p></article>
+  <article class="card"><div class="kicker">Theme 04</div><h3>Individuality and conformity</h3><p>Winston’s private doubts challenge the Party’s demand for complete obedience. His struggle shows the human desire to think independently, while his eventual defeat demonstrates the pressure an oppressive system can place on personal identity.</p></article>
+  <article class="card full"><div class="kicker">Theme 05</div><h3>Love and human connection</h3><p>Winston and Julia’s relationship gives them a private bond beyond the Party’s rules. Their connection is an act of resistance because the Party wants citizens’ loyalty directed toward Big Brother. The relationship shows how personal affection can conflict with a government that seeks total control.</p></article>
+ </div>
+</section>
+
+<section id="author" class="page">
+ <div class="sectionhead"><div class="eyebrow">05 / Context</div><h2>Author’s Perspective & Purpose</h2><div class="rule"></div><p>Orwell’s novel warns readers about totalitarianism and the systems that allow political power to go unchecked.</p></div>
+ <div class="card">
+  <p>George Orwell wrote <em>1984</em> as a warning about totalitarian government, propaganda, censorship, and the abuse of power. He was concerned with political systems that demand unquestioning loyalty and attempt to control what people know and believe.</p>
+  <p>The novel’s treatment of historical records is central to this warning. Winston’s job at the Ministry of Truth shows how a government can manipulate public understanding by changing documents and removing evidence that challenges its claims. Orwell suggests that truth becomes fragile when those in power control the information people can access.</p>
+  <p>Orwell also explores the connection between language and political control through Newspeak. By reducing the vocabulary available to citizens, the Party tries to make independent or rebellious ideas harder to express. This suggests that protecting free expression is an important part of protecting independent thought.</p>
+  <p>Ultimately, Orwell wants readers to recognize the danger of concentrated power before it becomes impossible to challenge. The novel emphasizes the importance of truth, privacy, freedom of expression, and the ability to question authority.</p>
+ </div>
+ <div class="callout" style="margin-top:18px"><strong>Author’s central warning:</strong> A government that controls information and punishes independent thought can threaten people’s ability to understand reality and make meaningful choices.</div>
+</section>
+
+<section id="characters" class="page">
+ <div class="sectionhead"><div class="eyebrow">06 / People</div><h2>Character Analysis</h2><div class="rule"></div><p>The main characters reveal different ways people respond to the Party’s power.</p></div>
+ <div class="grid">
+  <article class="card character"><div class="characterart">W</div><div><h3>Winston Smith</h3><p>Winston is an Outer Party member who secretly questions the government. He represents the desire for truth, memory, and individuality. Although he wants to resist, he is also fearful and uncertain. His eventual surrender demonstrates the Party’s ability to break down personal independence.</p></div></article>
+  <article class="card character"><div class="characterart">J</div><div><h3>Julia</h3><p>Julia is practical, rebellious, and interested in enjoying freedom in her personal life. Unlike Winston, she is less focused on understanding the Party’s political structure. Her relationship with Winston represents private affection and everyday resistance.</p></div></article>
+  <article class="card character"><div class="characterart">O</div><div><h3>O’Brien</h3><p>O’Brien is an intelligent and powerful Party member who initially appears to share Winston’s doubts. He is eventually revealed as an agent of the Party. He represents deception, ideological control, and the Party’s ability to manipulate people’s hopes.</p></div></article>
+  <article class="card character"><div class="characterart">B</div><div><h3>Big Brother</h3><p>Big Brother is the symbolic leader of Oceania. His image represents surveillance, authority, and the Party’s demand for loyalty. Whether he exists as an individual is less important than the power his image holds over citizens.</p></div></article>
+  <article class="card full"><h3>How the characters contrast</h3><p>Winston seeks truth and tries to understand the system; Julia focuses on personal freedom; O’Brien uses knowledge to enforce the system; and Big Brother represents the system’s public image. Together, they show how power affects both private relationships and public beliefs.</p></article>
+ </div>
+</section>
+
+<section id="evidence" class="page">
+ <div class="sectionhead"><div class="eyebrow">07 / Evidence</div><h2>Quotes & Personal Reflection</h2><div class="rule"></div><p>Short quotations connect the novel’s language to its central ideas. Confirm page numbers in the edition used for class.</p></div>
+ <div class="grid">
+  <article class="card"><div class="quote">“BIG BROTHER IS WATCHING YOU.”</div><p>This slogan represents constant surveillance. It reminds citizens that the Party claims authority over their private lives.</p><p class="small">Use for: surveillance and control · Page: add from your edition</p></article>
+  <article class="card"><div class="quote">“WAR IS PEACE”</div><p>This contradiction shows how the Party twists language and logic to make its control seem reasonable.</p><p class="small">Use for: propaganda and language · Page: add from your edition</p></article>
+  <article class="card"><div class="quote">“FREEDOM IS SLAVERY”</div><p>The slogan reverses the ordinary meaning of freedom, showing the Party’s attempt to replace independent judgment with its own beliefs.</p><p class="small">Use for: language and conformity · Page: add from your edition</p></article>
+  <article class="card"><div class="quote">“IGNORANCE IS STRENGTH”</div><p>The slogan suggests that keeping citizens uninformed makes the Party stronger because people have less ability to challenge it.</p><p class="small">Use for: information and power · Page: add from your edition</p></article>
+  <article class="card full"><div class="quote">“Who controls the past controls the future: who controls the present controls the past.”</div><p>This statement explains why the Party continually rewrites historical records. If it can control what people believe happened, it can influence how they understand the present and imagine the future.</p><p class="small">Use for: truth and history · Page: add from your edition</p></article>
+  <article class="card full"><div class="kicker">Personal reflection</div><h3>What the novel made me consider</h3><p>The most interesting part of <em>1984</em> is that the Party tries to control more than people’s actions. It also tries to control their memories, relationships, language, and understanding of reality. That makes the society especially frightening because people may struggle to recognize when they are being manipulated.</p><p>Winston’s character makes the novel memorable. At first, he believes that remembering the truth and protecting his individuality will help him resist. His eventual defeat shows how powerful constant pressure and manipulation can become.</p><p>The novel also feels relevant because misinformation, propaganda, and privacy remain important issues. Modern society is not the same as Oceania, but Orwell’s warning encourages readers to question information and think critically. My biggest takeaway is that freedom depends on access to truth, the ability to express ideas, and the ability to think independently.</p></article>
+ </div>
+ <div class="callout" style="margin-top:18px"><strong>Before submitting:</strong> Add the correct page number for every quotation using your class edition. Page numbers vary between publishers and formats. Also check that your teacher expects these exact sections and add any required class-specific details.</div>
+</section>
+</main>
+<footer>1984 · A Literary Analysis · Based on the novel by George Orwell<br><span class="small">A student-created reading project</span></footer>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+</script>
+</body>
+</html>
